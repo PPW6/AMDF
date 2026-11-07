@@ -1,6 +1,39 @@
-# AMDF
-AMDF is a target-property-driven, end-to-end autonomous materials design workflow that integrates scientific literature parsing, AI-ready dataset construction, and machine-learning-guided alloy design within a unified pipeline.
+# MatStruct 与 AMDF
 
-test website: http://39.97.228.208:18080
-test username: root
-test password: root
+**MatStruct 从科技文献中提取材料数据，AMDF 利用数据预测性能并生成合金设计方案。**
+
+## MatStruct｜科技文献多模态数据提取
+
+MatStruct 面向材料科技文献，自动提取文本、表格和图像中的实验信息，并将同一试样的成分、工艺与性能关联为结构化记录。
+
+- **文本与表格提取**：识别材料成分、加工工艺及性能指标，提取表格中的数值与单位。
+- **图像数据提取**：解析坐标轴和图例，恢复数据点数值并确定其所属系列。
+- **跨模态对齐**：将分散于正文、表格和图像中的信息归并到对应的实验记录，为数据库构建与建模提供数据。
+
+## AMDF｜目标性能导向的材料智能设计
+
+AMDF 是端到端材料智能设计平台，贯通文献数据解析、AI-ready 数据集构建与机器学习驱动的合金设计。
+
+- **数据检索与分析**：从铜合金 AI-ready 数据库中检索、筛选与设计任务相关的记录，构建专题数据集。
+- **自动建模与预测**：自动完成数据预处理、模型训练、超参数优化与模型评估，用于预测合金性能。
+- **设计方案生成**：支持目标性能导向的成分逆向设计、固定成分下的工艺优化，以及成分–工艺协同设计。
+
+## 在线试用
+
+请根据当前网络选择访问入口。
+
+| 平台 | 北京科技大学校园网 | 非校园网 |
+| --- | --- | --- |
+| MatStruct | [校内试用](http://202.204.57.59:5173) | [校外试用](http://39.97.228.208:19090) |
+| AMDF | [校内试用](http://222.28.74.197:18080) | [校外试用](http://39.97.228.208:18080) |
+
+### 开放测试账号
+
+打开对应试用入口后，使用下表账号登录。
+
+| 平台 | 适用入口 | 测试账号 | 测试密码 |
+| --- | --- | --- | --- |
+| MatStruct | 校内试用 | `1829143805@163.com` | `a123456.` |
+| AMDF | 校内、校外试用 | `root` | `root` |
+
+MatStruct 校外入口的登录账号待确认。试用环境请勿上传涉密文档或未公开的实验数据。
