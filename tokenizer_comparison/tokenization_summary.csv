@@ -1,0 +1,11 @@
+﻿category,model,entity_count,mean_tokens_per_entity,single_token_entity_percent,entities_with_UNK_percent,total_UNK_tokens
+material,DeBERTa,100,9.54,0.0,0.0,0
+material,CopperBERT,100,3.28,7.0,0.0,0
+process,DeBERTa,100,2.22,14.0,0.0,0
+process,CopperBERT,100,1.78,34.0,0.0,0
+value_unit,DeBERTa,100,4.79,0.0,0.0,0
+value_unit,CopperBERT,100,3.0,0.0,0.0,0
+number,DeBERTa,100,2.54,22.0,0.0,0
+number,CopperBERT,100,1.7,30.0,0.0,0
+all,DeBERTa,400,4.7725,9.0,0.0,0
+all,CopperBERT,400,2.44,17.75,0.0,0

@@ -1,0 +1,401 @@
+﻿category,subtype,form,entity
+material,Cu-Zn,composition,Cu-2Zn
+material,Cu-Fe-P-Mg,composition,Cu-4.77Fe-0.06P-0.27Mg
+material,Cu-Al-Ni,composition,Cu-2Al-5Ni
+material,Cu-Ag,composition,Cu-1Ag
+material,Cu-Cr-Ag,composition,Cu-1.14Cr-1Ag
+material,Cu-Sn,composition,Cu-3Sn
+material,Cu-Cr-Sn,composition,Cu-1Cr-3Sn
+material,Cu-Cr,composition,Cu-0.2Cr
+material,Cu-Al,composition,Cu-7.7Al
+material,Cu-Fe,composition,Cu-4.32Fe
+material,Cu-Ag,composition,Cu-2Ag
+material,Cu-Zn,composition,Cu-6.18Zn
+material,Cu-Co,composition,Cu-0.83Co
+material,Cu-Ni-Co-Si-Cr,composition,Cu-7.03Ni-0.37Co-1.3Si-1Cr
+material,Cu-Ti,composition,Cu-3.5Ti
+material,Cu-Cr-Fe,composition,Cu-0.4Cr-0.88Fe
+material,Cu-Co-Si,composition,Cu-1.26Co-1Si
+material,Cu-Ni-Sn,composition,Cu-6.6Ni-5Sn
+material,Cu-Al,composition,Cu-6.28Al
+material,Cu-Cr-Ag,composition,Cu-0.94Cr-1.6Ag
+material,Cu-Ni-Sn,composition,Cu-4.36Ni-1.69Sn
+material,Cu-Cr-Sn,composition,Cu-1.446Cr-2.41Sn
+material,Cu-Ni-Si-Mg,composition,Cu-5.2Ni-1Si-0.15Mg
+material,Cu-Ni-Co-Si-Cr,composition,Cu-5.5Ni-1Co-1.82Si-0.77Cr
+material,Cu-Al,composition,Cu-5.15Al
+material,Cu-Cr,composition,Cu-1.22Cr
+material,Cu-Co-Si,composition,Cu-0.5Co-2Si
+material,Cu-Cr-Sn,composition,Cu-0.4Cr-3.23Sn
+material,Cu-Cr-Zn,composition,Cu-0.89Cr-5.75Zn
+material,Cu-Ti,composition,Cu-3.11Ti
+material,Cu-Ag,composition,Cu-1.18Ag
+material,Cu-Ni-Co-Si,composition,Cu-7.44Ni-1.78Co-0.45Si
+material,Cu-Co,composition,Cu-1.5Co
+material,Cu-Cr-Sn-Zn,composition,Cu-1Cr-0.28Sn-1Zn
+material,Cu-Ni-Sn,composition,Cu-7.64Ni-4Sn
+material,Cu-Cr-Ag,composition,Cu-1.4Cr-0.28Ag
+material,Cu-Ni-Co-Si-Cr,composition,Cu-3.52Ni-0.96Co-1.29Si-0.388Cr
+material,Cu-Ni-Si,composition,Cu-1.89Ni-0.8Si
+material,Cu-Sn,composition,Cu-2.37Sn
+material,Cu-Co-Si,composition,Cu-1.46Co-1.1Si
+material,Cu-Cr,composition,Cu-1Cr
+material,Cu-Ni-Si-Mg,composition,Cu-7.43Ni-0.28Si-0.12Mg
+material,Cu-Cr-Zr,composition,Cu-1Cr-0.23Zr
+material,Cu-Fe-P,composition,Cu-0.28Fe-0.2P
+material,Cu-Ni,composition,Cu-2.62Ni
+material,Cu-Cr-Zr,composition,Cu-0.54Cr-0.22Zr
+material,Cu-Ni-Si-Mg,composition,Cu-2.53Ni-1.847Si-0.08Mg
+material,Cu-Fe,composition,Cu-1Fe
+material,Cu-Zr,composition,Cu-0.15Zr
+material,Cu-Fe-P,composition,Cu-4.57Fe-0.04P
+material,Cu-Al-Ni,composition,Cu-7.3Al-5.04Ni
+material,Cu-Ti,composition,Cu-1.11Ti
+material,Cu-Cr,composition,Cu-0.23Cr
+material,Cu-Sn,composition,Cu-2Sn
+material,Cu-Cr-Zr,composition,Cu-0.15Cr-0.157Zr
+material,Cu-Co,composition,Cu-1.89Co
+material,Cu-Fe-P-Mg,composition,Cu-0.99Fe-0.18P-0.12Mg
+material,Cu-Cr-Zr,composition,Cu-0.5Cr-0.2Zr
+material,Cu-Zr,composition,Cu-0.08Zr
+material,Cu-Sn,composition,Cu-4.08Sn
+material,Cu-Cr-Zn,composition,Cu-1.34Cr-4Zn
+material,Cu-Ni,composition,Cu-2.1Ni
+material,Cu-Ni-Si,composition,Cu-1.98Ni-2Si
+material,Cu-Ni-Sn,composition,Cu-7.25Ni-0.81Sn
+material,Cu-Cr-Fe,composition,Cu-0.4Cr-1.029Fe
+material,Cu-Ti,composition,Cu-2Ti
+material,Cu-Al-Ni,composition,Cu-7.87Al-6.04Ni
+material,Cu-Ni-Si-Mg,composition,Cu-2.95Ni-1.18Si-0.15Mg
+material,Cu-Co,composition,Cu-0.9Co
+material,Cu-Ni-Co-Si,composition,Cu-2.85Ni-1Co-1Si
+material,Cu-Ni-Si,composition,Cu-4.74Ni-2Si
+material,Cu-Ni-Co-Si-Cr,composition,Cu-2.81Ni-1.95Co-1.11Si-1.241Cr
+material,Cu-Co-Si,composition,Cu-2Co-0.94Si
+material,Cu-Zn,composition,Cu-0.43Zn
+material,Cu-Cr-Zn,composition,Cu-1Cr-4.58Zn
+material,Cu-Fe-P,composition,Cu-4.25Fe-0.05P
+material,Cu-Cr-Ag,composition,Cu-1Cr-1.45Ag
+material,Cu-Cr-Fe,composition,Cu-0.84Cr-1.49Fe
+material,Cu-Cr-Sn,composition,Cu-1Cr-4.27Sn
+material,Cu-Ni-Co-Si,composition,Cu-5Ni-1.89Co-2Si
+material,Cu-Fe-P,composition,Cu-4Fe-0.2P
+material,Cu-Fe,composition,Cu-3Fe
+material,Cu-Ni,composition,Cu-1.51Ni
+material,Cu-Fe-P-Mg,composition,Cu-3Fe-0.03P-0.11Mg
+material,Cu-Ni-Si,composition,Cu-3.39Ni-1.6Si
+material,Cu-Fe-P-Mg,composition,Cu-4.72Fe-0.02P-0.15Mg
+material,Cu-Zr,composition,Cu-0.3Zr
+material,Cu-Zr,composition,Cu-0.063Zr
+material,Cu-Zn,composition,Cu-7Zn
+material,Cu-Ni,composition,Cu-3.2Ni
+material,Cu-Cr-Zn,composition,Cu-1.23Cr-2.18Zn
+material,Cu-Cr-Sn-Zn,composition,Cu-0.71Cr-3.03Sn-8Zn
+material,Cu-Al,composition,Cu-7Al
+material,Cu-Ni-Co-Si,composition,Cu-1Ni-2Co-0.83Si
+material,Cu-Cr-Fe,composition,Cu-0.8Cr-2.096Fe
+material,Cu-Cr-Sn-Zn,composition,Cu-1Cr-1.6Sn-5.89Zn
+material,Cu-Ag,composition,Cu-1.63Ag
+material,Cu-Cr-Sn-Zn,composition,Cu-0.56Cr-1Sn-4.01Zn
+material,Cu-Fe,composition,Cu-4.33Fe
+material,Cu-Al-Ni,composition,Cu-6.217Al-2Ni
+process,hot extrusion,past_or_participle,hot extruded
+process,homogenization treatment,noun,homogenization treatment
+process,quenching treatment,third_person_singular,quenches
+process,pre-aging treatment,noun,pre-aging treatment
+process,electrodeposition,third_person_singular,electrodeposits
+process,sintering treatment,third_person_singular,sinters
+process,annealing treatment,past_or_participle,annealed
+process,electroplating treatment,third_person_singular,electroplates
+process,hot rolling,third_person_singular,hot rolls
+process,quenching treatment,past_or_participle,quenched
+process,solution treatment,noun,solution treatment
+process,hot compression,ing_form,hot compressing
+process,cold drawing,base_verb,cold draw
+process,hot rolling,base_verb,hot roll
+process,wire drawing,noun,wire drawing
+process,hot rolling,ing_form,hot-rolling
+process,electrodeposition,past_or_participle,electrodeposited
+process,homogenization treatment,third_person_singular,homogenizes
+process,pre-aging treatment,base_verb,pre-age
+process,electrodeposition,noun,electrodeposition
+process,solution treatment,base_verb,solution treat
+process,homogenization treatment,past_or_participle,homogenized
+process,pre-aging treatment,ing_form,pre-aging
+process,annealing treatment,base_verb,anneal
+process,wire drawing,past_or_participle,drew wire
+process,stress-relief treatment,ing_form,stress relieving
+process,recrystallization treatment,base_verb,recrystallize
+process,cold extrusion,past_or_participle,cold extruded
+process,wire drawing,ing_form,drawing wire
+process,solution treatment,past_or_participle,solution treated
+process,cold extrusion,ing_form,cold extruding
+process,stress-relief treatment,past_or_participle,stress relieved
+process,solution treatment,third_person_singular,solution treats
+process,hot rolling,noun,hot rolling
+process,electrodeposition,ing_form,electrodepositing
+process,quenching treatment,ing_form,quenching
+process,sintering treatment,ing_form,sintering
+process,cold drawing,third_person_singular,cold draws
+process,pre-aging treatment,third_person_singular,pre-ages
+process,quenching treatment,noun,quenching treatment
+process,hot forging,third_person_singular,hot forges
+process,hot extrusion,noun,hot extrusion
+process,cold rolling,noun,cold rolling
+process,cold rolling,third_person_singular,cold rolls
+process,quenching treatment,base_verb,quench
+process,cold rolling,base_verb,cold roll
+process,annealing treatment,third_person_singular,anneals
+process,stress-relief treatment,third_person_singular,stress relieves
+process,overaging treatment,past_or_participle,overaged
+process,electroplating treatment,base_verb,electroplate
+process,overaging treatment,third_person_singular,overages
+process,sintering treatment,past_or_participle,sintered
+process,hot extrusion,third_person_singular,hot extrudes
+process,hot forging,noun,hot forging
+process,stress-relief treatment,noun,stress-relief treatment
+process,electroplating treatment,past_or_participle,electroplated
+process,recrystallization treatment,noun,recrystallization treatment
+process,wire drawing,third_person_singular,draws wire
+process,cold extrusion,noun,cold extrusion
+process,aging treatment,base_verb,age
+process,cold rolling,past_or_participle,cold rolled
+process,stress-relief treatment,base_verb,stress relieve
+process,hot rolling,past_or_participle,hot rolled
+process,recrystallization treatment,ing_form,recrystallizing
+process,cold drawing,past_or_participle,cold drawn
+process,hot extrusion,ing_form,hot extruding
+process,electrodeposition,base_verb,electrodeposit
+process,cold drawing,noun,cold drawing
+process,homogenization treatment,base_verb,homogenize
+process,overaging treatment,ing_form,overaging
+process,homogenization treatment,ing_form,homogenizing
+process,wire drawing,base_verb,draw wire
+process,annealing treatment,noun,annealing treatment
+process,aging treatment,third_person_singular,ages
+process,hot forging,base_verb,hot forge
+process,hot compression,past_or_participle,hot compressed
+process,pre-aging treatment,past_or_participle,pre-aged
+process,cold extrusion,third_person_singular,cold extrudes
+process,cold extrusion,base_verb,cold extrude
+process,hot compression,base_verb,hot compress
+process,aging treatment,past_or_participle,aged
+process,solution treatment,ing_form,solution treating
+process,recrystallization treatment,past_or_participle,recrystallized
+process,hot forging,ing_form,hot-forging
+process,cold drawing,ing_form,cold-drawing
+process,sintering treatment,base_verb,sinter
+process,recrystallization treatment,third_person_singular,recrystallizes
+process,aging treatment,noun,aging treatment
+process,electroplating treatment,ing_form,electroplating
+process,cold rolling,ing_form,cold-rolling
+process,hot compression,third_person_singular,hot compresses
+process,overaging treatment,base_verb,overage
+process,annealing treatment,ing_form,annealing
+process,electroplating treatment,noun,electroplating treatment
+process,sintering treatment,noun,sintering treatment
+process,hot extrusion,base_verb,hot extrude
+process,hot forging,past_or_participle,hot forged
+process,hot compression,noun,hot compression
+process,aging treatment,ing_form,aging
+process,overaging treatment,noun,overaging treatment
+value_unit,composition,at.%,6.413 at.%
+value_unit,elongation_or_reduction,%,87.6 %
+value_unit,strength,MPa,133.7 MPa
+value_unit,conductivity,MS/m,13.92 MS/m
+value_unit,composition,at.%,7.359 at.%
+value_unit,time,min,127 min
+value_unit,thickness,mm,8.072 mm
+value_unit,strength,MPa,920.7 MPa
+value_unit,activation_energy,kJ/mol,142.3 kJ/mol
+value_unit,temperature,°C,251 °C
+value_unit,conductivity,MS/m,30.36 MS/m
+value_unit,time,h,14.76 h
+value_unit,conductivity,MS/m,22.73 MS/m
+value_unit,time,min,49 min
+value_unit,modulus,GPa,137.7 GPa
+value_unit,conductivity,%IACS,57.3 %IACS
+value_unit,conductivity,%IACS,53.5 %IACS
+value_unit,grain_size,μm,13.81 μm
+value_unit,time,h,15.46 h
+value_unit,modulus,GPa,116.8 GPa
+value_unit,composition,wt.%,5.679 wt.%
+value_unit,dislocation_density,m⁻²,3.40e+14 m⁻²
+value_unit,resistivity,μΩ·cm,2.17 μΩ·cm
+value_unit,conductivity,MS/m,43.28 MS/m
+value_unit,time,h,19.92 h
+value_unit,strain_rate,s⁻¹,0.8445 s⁻¹
+value_unit,thickness,mm,0.767 mm
+value_unit,temperature,°C,131 °C
+value_unit,modulus,GPa,97 GPa
+value_unit,dislocation_density,m⁻²,3.96e+14 m⁻²
+value_unit,time,min,33 min
+value_unit,thickness,mm,8.342 mm
+value_unit,time,s,522 s
+value_unit,temperature,K,1124 K
+value_unit,conductivity,%IACS,38.8 %IACS
+value_unit,precipitate_size,nm,2.5 nm
+value_unit,thickness,mm,5.028 mm
+value_unit,resistivity,μΩ·cm,6.71 μΩ·cm
+value_unit,activation_energy,kJ/mol,55.1 kJ/mol
+value_unit,resistivity,μΩ·cm,8.57 μΩ·cm
+value_unit,time,s,5 s
+value_unit,time,h,0.73 h
+value_unit,composition,wt.%,0.177 wt.%
+value_unit,hardness,HV,65.8 HV
+value_unit,strength,MPa,336.6 MPa
+value_unit,precipitate_size,nm,149.7 nm
+value_unit,elongation_or_reduction,%,82 %
+value_unit,hardness,HV,97.2 HV
+value_unit,strength,MPa,561.8 MPa
+value_unit,time,s,86 s
+value_unit,activation_energy,kJ/mol,106.9 kJ/mol
+value_unit,elongation_or_reduction,%,5 %
+value_unit,thickness,mm,7.052 mm
+value_unit,temperature,K,884 K
+value_unit,resistivity,μΩ·cm,7.87 μΩ·cm
+value_unit,grain_size,μm,0.87 μm
+value_unit,composition,wt.%,0.93 wt.%
+value_unit,temperature,°C,805 °C
+value_unit,dislocation_density,m⁻²,1.69e+14 m⁻²
+value_unit,resistivity,μΩ·cm,5.77 μΩ·cm
+value_unit,time,s,241 s
+value_unit,temperature,°C,399 °C
+value_unit,temperature,°C,891 °C
+value_unit,strain_rate,s⁻¹,0.08822 s⁻¹
+value_unit,strain_rate,s⁻¹,0.58891 s⁻¹
+value_unit,hardness,HV,252.2 HV
+value_unit,strain_rate,s⁻¹,0.24339 s⁻¹
+value_unit,precipitate_size,nm,76.7 nm
+value_unit,conductivity,MS/m,47.26 MS/m
+value_unit,temperature,K,1164 K
+value_unit,hardness,HV,75.5 HV
+value_unit,hardness,HV,235.4 HV
+value_unit,composition,wt.%,4.591 wt.%
+value_unit,precipitate_size,nm,66.3 nm
+value_unit,temperature,K,1297 K
+value_unit,grain_size,μm,30.21 μm
+value_unit,strain_rate,s⁻¹,0.52401 s⁻¹
+value_unit,conductivity,%IACS,38.7 %IACS
+value_unit,conductivity,%IACS,72.6 %IACS
+value_unit,activation_energy,kJ/mol,229.3 kJ/mol
+value_unit,grain_size,μm,21.2 μm
+value_unit,elongation_or_reduction,%,55.1 %
+value_unit,elongation_or_reduction,%,2.8 %
+value_unit,grain_size,μm,25.63 μm
+value_unit,precipitate_size,nm,36 nm
+value_unit,composition,at.%,2.605 at.%
+value_unit,dislocation_density,m⁻²,3.11e+14 m⁻²
+value_unit,temperature,K,1136 K
+value_unit,composition,at.%,6.658 at.%
+value_unit,time,min,62 min
+value_unit,composition,wt.%,3.347 wt.%
+value_unit,time,s,340 s
+value_unit,strength,MPa,796.5 MPa
+value_unit,modulus,GPa,132.2 GPa
+value_unit,activation_energy,kJ/mol,142.2 kJ/mol
+value_unit,time,h,22.31 h
+value_unit,modulus,GPa,94.1 GPa
+value_unit,time,min,56 min
+value_unit,composition,at.%,4.949 at.%
+value_unit,dislocation_density,m⁻²,3.34e+14 m⁻²
+number,two_decimals,number_only,212.67
+number,two_decimals,number_only,800.32
+number,integer,number_only,262
+number,two_decimals,number_only,405.63
+number,two_decimals,number_only,171.77
+number,one_decimal,number_only,862.7
+number,two_decimals,number_only,237.04
+number,integer,number_only,673
+number,one_decimal,number_only,253.9
+number,integer,number_only,1318
+number,one_decimal,number_only,314.6
+number,two_decimals,number_only,908.13
+number,two_decimals,number_only,306.72
+number,two_decimals,number_only,57.27
+number,one_decimal,number_only,61.9
+number,integer,number_only,683
+number,integer,number_only,192
+number,two_decimals,number_only,867.61
+number,one_decimal,number_only,165.8
+number,three_decimals,number_only,2.656
+number,integer,number_only,1440
+number,integer,number_only,633
+number,two_decimals,number_only,981.13
+number,two_decimals,number_only,373.47
+number,integer,number_only,803
+number,three_decimals,number_only,8.642
+number,integer,number_only,1373
+number,two_decimals,number_only,699.94
+number,two_decimals,number_only,945.27
+number,integer,number_only,1374
+number,one_decimal,number_only,796.8
+number,integer,number_only,370
+number,integer,number_only,635
+number,two_decimals,number_only,614.75
+number,one_decimal,number_only,884.4
+number,integer,number_only,1360
+number,integer,number_only,1404
+number,integer,number_only,1042
+number,integer,number_only,38
+number,two_decimals,number_only,311.34
+number,two_decimals,number_only,482.14
+number,integer,number_only,1219
+number,integer,number_only,1345
+number,integer,number_only,167
+number,integer,number_only,1483
+number,integer,number_only,439
+number,two_decimals,number_only,254.31
+number,one_decimal,number_only,831.8
+number,two_decimals,number_only,605.14
+number,one_decimal,number_only,484.7
+number,one_decimal,number_only,1210.2
+number,three_decimals,number_only,3.272
+number,two_decimals,number_only,889.08
+number,two_decimals,number_only,810.07
+number,three_decimals,number_only,4.617
+number,integer,number_only,1235
+number,integer,number_only,290
+number,integer,number_only,717
+number,two_decimals,number_only,573.67
+number,integer,number_only,772
+number,one_decimal,number_only,1255.3
+number,one_decimal,number_only,225.4
+number,two_decimals,number_only,538.53
+number,integer,number_only,1431
+number,one_decimal,number_only,559.9
+number,two_decimals,number_only,886.53
+number,two_decimals,number_only,582.23
+number,two_decimals,number_only,216.98
+number,two_decimals,number_only,313.49
+number,one_decimal,number_only,1383.6
+number,integer,number_only,1324
+number,two_decimals,number_only,747.67
+number,two_decimals,number_only,782.83
+number,one_decimal,number_only,1291.3
+number,three_decimals,number_only,6.257
+number,one_decimal,number_only,1263.1
+number,integer,number_only,308
+number,one_decimal,number_only,371.2
+number,two_decimals,number_only,588.42
+number,integer,number_only,1079
+number,integer,number_only,1344
+number,one_decimal,number_only,1368.3
+number,integer,number_only,174
+number,two_decimals,number_only,493.78
+number,one_decimal,number_only,1447.9
+number,integer,number_only,742
+number,integer,number_only,1145
+number,integer,number_only,636
+number,integer,number_only,743
+number,integer,number_only,265
+number,two_decimals,number_only,202.19
+number,integer,number_only,1357
+number,two_decimals,number_only,818.86
+number,one_decimal,number_only,126.5
+number,two_decimals,number_only,441.41
+number,two_decimals,number_only,986.18
+number,integer,number_only,1194
+number,integer,number_only,868
+number,integer,number_only,1452
+number,two_decimals,number_only,943.18
